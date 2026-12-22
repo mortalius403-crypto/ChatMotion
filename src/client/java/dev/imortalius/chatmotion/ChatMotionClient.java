@@ -13,6 +13,7 @@ public final class ChatMotionClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        ChatMotionConfig.load();
         openSettings = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.chatmotion.open_settings",
                 InputConstants.Type.KEYSYM,
