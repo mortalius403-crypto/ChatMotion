@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "chatmotion",
+  "version": "${version}",
+  "name": "ChatMotion",
+  "description": "A smooth, glass-inspired animated chat interface.",
+  "authors": ["Imortalius"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.imortalius.chatmotion.ChatMotionClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
