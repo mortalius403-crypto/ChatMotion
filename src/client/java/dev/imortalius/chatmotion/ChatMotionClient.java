@@ -23,7 +23,7 @@ public final class ChatMotionClient implements ClientModInitializer {
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             while (openSettings.consumeClick()) {
                 if (client.player != null && client.gui.screen() == null) {
-                    client.gui.setScreenAndShow(new ChatMotionSettingsScreen());
+                    client.gui.setScreen(new ChatMotionSettingsScreen());
                 }
             }
         });
